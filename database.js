@@ -1,7 +1,8 @@
 const { MongoClient } = require("mongodb");
 
+
 const url =
-  "mongodb+srv://namastedev:ECXK5j0d4OuHZhs6@namastenode.rc211ms.mongodb.net/";
+  "mongodb+srv://dipakdeshmukh1911_db_user:rwMbKcdjwk9EbBpp@namstenode.2iv4w4t.mongodb.net/";
 
 const client = new MongoClient(url);
 
